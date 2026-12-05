@@ -44,9 +44,9 @@
 2. Створено локальний репозиторій, додано `README.md` і зроблено перший коміт у `main`.
 3. Командою `gh repo create` створено публічний репозиторій на GitHub і відправлено гілку `main`.
 4. У гілці `initialize-repository` додано файл роботи, шаблон Pull Request і `.gitignore`, створено Pull Request #1.
-5. Додано одногрупників VladyslavBoyko, Marko-andiipnu та arsum22 як учасників репозиторію.
+5. Додано одногрупників VladyslavBoyko та Marko-andiipnu як учасників репозиторію.
 6. Для гілки `main` увімкнено правило захисту: злиття можливе лише через Pull Request з двома схваленнями.
-7. У гілці `add-lab1-practice` доповнено файл роботи, створено Pull Request #2 з рецензентами Marko-andiipnu та arsum22, отримано два схвалення і виконано злиття.
+7. У гілці `add-lab1-practice` доповнено файл роботи, створено Pull Request #2 з рецензентами VladyslavBoyko та Marko-andiipnu, отримано два схвалення і виконано злиття.
 
 ## Висновки
 
