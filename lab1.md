@@ -37,3 +37,13 @@
 - **merge** – злиття змін.
 
 Основні команди: `git init`, `git clone`, `git add`, `git commit`, `git status`, `git push`, `git pull`, `git fetch`, `git branch`, `git checkout`, `git merge`.
+
+## Хід роботи
+
+1. Перевірено встановлення Git і GitHub CLI, налаштовано `user.name`, `user.email` та гілку за замовчуванням `main`.
+2. Створено локальний репозиторій, додано `README.md` і зроблено перший коміт у `main`.
+3. Командою `gh repo create` створено публічний репозиторій на GitHub і відправлено гілку `main`.
+4. У гілці `initialize-repository` додано файл роботи, шаблон Pull Request і `.gitignore`, створено Pull Request #1.
+5. Додано одногрупників VladyslavBoyko та Marko-andiipnu як учасників репозиторію.
+6. Для гілки `main` увімкнено правило захисту: злиття можливе лише через Pull Request з двома схваленнями.
+7. У гілці `add-lab1-practice` доповнено файл роботи, створено Pull Request #2 з двома рецензентами, отримано два схвалення і виконано злиття.
